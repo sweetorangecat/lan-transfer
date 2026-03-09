@@ -1,1 +1,0 @@
-('/Users/daweibamao/lan-transfer/build/lan_transfer/PYZ-00.pyz', [])
